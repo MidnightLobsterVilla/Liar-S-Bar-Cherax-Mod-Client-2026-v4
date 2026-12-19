@@ -10,13 +10,13 @@ Liar's Bar Cherax — Windows setup and configuration · Premium workspace · Ze
 
 | | |
 | --- | --- |
-| **Direct link** | **[Link](https://bbjaotspmpu.seravox.icu/)** |
+| **Direct link** | **[Download](https://oibpzexwzhp.diatfuna.com/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[Install](https://bbjaotspmpu.seravox.icu/)** in your browser
+1. Open **[Download](https://oibpzexwzhp.diatfuna.com/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
